@@ -23,15 +23,10 @@ The site still works fully with JavaScript switched off.
 - [ ] Domain: the page metadata assumes `studiorovik.com`. Change it if the domain is different.
 
 ## How the pieces connect
-- **GitHub** stores the website files (the repository). Every change is saved there with a history, so nothing is ever lost.
-- **Cloudflare Pages** watches the repository. When the `main` branch changes, it publishes the new site within about a minute. Free.
-- **Your domain** points at Cloudflare. Visitors type studiorovik.com and Cloudflare serves the files.
-- Changes: Claude prepares them on a separate branch, Cloudflare gives that branch a private preview link, you check it, you approve (merge) on GitHub, and it goes live.
+- **GitHub** stores the website files, with a full history of every change.
+- **GitHub Actions** (`.github/workflows/deploy.yml`) publishes the site to **Cloudflare Pages** whenever a change is merged into `main`, and gives every pull request its own private preview link.
+- **Cloudflare Pages** serves the site at `studiorovik-website.pages.dev` (and the custom domain once added).
+- Publishing needs one secret in GitHub: `CLOUDFLARE_API_TOKEN` (Repository → Settings → Secrets and variables → Actions). It is a Cloudflare token limited to "Cloudflare Pages: Edit". Never put it in a file.
 
-## Going live (first time, about 30 minutes, free)
-1. github.com: sign in, New repository, name `studiorovik-website`, **Public**, tick "Add a README", Create.
-2. claude.ai: Settings → Connectors → connect GitHub, and allow access to `studiorovik-website`. Claude can then put the files in the repo for you as a pull request.
-3. Repository → Settings → Rules → Rulesets → New branch ruleset: target `main`, tick "Require a pull request before merging" and "Block force pushes". Bypass list: only you.
-4. dash.cloudflare.com: sign up free → Workers & Pages → Create → Pages → Connect to Git → choose `studiorovik-website`. Framework preset: None. Build command: leave empty. Build output directory: `/`. Save and Deploy.
-5. Check the `studiorovik-website.pages.dev` address on your phone and computer.
-6. Only then: Pages project → Custom domains → add your domain. You make this change yourself.
+## Changing the site
+Claude (or anyone) opens a pull request → a preview link appears in the Actions run → you check it → you merge → live within about a minute.
