@@ -24,6 +24,10 @@ env:
   CLOUDFLARE_ACCOUNT_ID: 4b5b8f50017c19314bcc5def016420e7
   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
 
+defaults:
+  run:
+    shell: bash   # bash -eo pipefail: any failed step stops the run
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
