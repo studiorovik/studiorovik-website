@@ -30,3 +30,8 @@ The site still works fully with JavaScript switched off.
 
 ## Changing the site
 Claude (or anyone) opens a pull request → a preview link appears in the Actions run → you check it → you merge → live within about a minute.
+
+## Releasing changes to styles or scripts
+Files in `assets/` are cached by browsers for 30 days. Every page links them with a version tag,
+for example `assets/site.css?v=20261214`. When `site.css` or any script changes, change that number
+in every `.html` file (use the release date), so returning visitors fetch the new files.
