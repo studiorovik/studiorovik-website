@@ -500,3 +500,26 @@ html.enq-open { overflow: hidden; }
   .enq-row { flex-direction: column; align-items: stretch; gap: var(--s3); }
 }
 .enq-panel:focus { outline: none; }
+
+/* Opening screen (14 Dec, fix): the text starts at the same place on every device, 18% of the way down
+   the screen below the header, instead of being centred and shifted up by a fixed 2 cm (which pushed it
+   under the header on short phones or with larger text settings). */
+.statement:first-child { justify-content: flex-start; padding-top: calc((100svh - var(--header)) * 0.18); }
+.statement:first-child .in { transform: none; }
+/* Keep the site light: ask browsers with a forced dark mode not to invert it */
+:root { color-scheme: only light; }
+/* Contact link (14 Dec): lands on the "Get in touch with us" title, a little below the header */
+#contact-h { scroll-margin-top: var(--s4); }
+/* Research list (14 Dec): names always stay on one line (a very long name ends in "…" instead of wrapping).
+   On phones and tablets the Type column is hidden, leaving the name and the status. */
+.rrow > :nth-child(1) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 860px) {
+  .rrow { grid-template-columns: minmax(0,1fr) auto; gap: 0 var(--s3); }
+  .rrow > :nth-child(1), .rrow > .ry { grid-column: auto; }
+  .rrow > :nth-child(2) { display: none; }
+}
+/* Enquiry pop-up on phones (14 Dec): a centred card like on large screens, not a sheet from the bottom */
+@media (max-width: 600px) {
+  .enq { place-items: center; padding: var(--gutter); }
+  .enq-panel { width: 100%; max-height: calc(100svh - 2 * var(--gutter)); padding: var(--s6) var(--s3) var(--s4); transform: translateY(18px); }
+}
