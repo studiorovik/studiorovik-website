@@ -518,3 +518,8 @@ html.enq-open { overflow: hidden; }
   .rrow > :nth-child(1), .rrow > .ry { grid-column: auto; }
   .rrow > :nth-child(2) { display: none; }
 }
+/* Enquiry pop-up on phones (14 Dec): a centred card like on large screens, not a sheet from the bottom */
+@media (max-width: 600px) {
+  .enq { place-items: center; padding: var(--gutter); }
+  .enq-panel { width: 100%; max-height: calc(100svh - 2 * var(--gutter)); padding: var(--s6) var(--s3) var(--s4); transform: translateY(18px); }
+}
