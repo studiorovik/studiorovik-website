@@ -508,3 +508,13 @@ html.enq-open { overflow: hidden; }
 .statement:first-child .in { transform: none; }
 /* Keep the site light: ask browsers with a forced dark mode not to invert it */
 :root { color-scheme: only light; }
+/* Contact link (14 Dec): lands on the "Get in touch with us" title, a little below the header */
+#contact-h { scroll-margin-top: var(--s4); }
+/* Research list (14 Dec): names always stay on one line (a very long name ends in "…" instead of wrapping).
+   On phones and tablets the Type column is hidden, leaving the name and the status. */
+.rrow > :nth-child(1) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 860px) {
+  .rrow { grid-template-columns: minmax(0,1fr) auto; gap: 0 var(--s3); }
+  .rrow > :nth-child(1), .rrow > .ry { grid-column: auto; }
+  .rrow > :nth-child(2) { display: none; }
+}
