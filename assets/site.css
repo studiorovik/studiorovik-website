@@ -535,4 +535,4 @@ html.enq-open { overflow: hidden; }
   .statement:first-child .s1, .statement:first-child .s2 p { font-size: calc(var(--t-body) * 8 / 7); }
 }
 /* Northwood photos (21 Dec): keep the person in frame when the site photo is cropped tall */
-.feature .p img.op-onsite { object-position: 66% 40%; }
+.feature .p img.op-gate { object-position: 47% 50%; }
