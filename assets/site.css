@@ -528,3 +528,10 @@ html.enq-open { overflow: hidden; }
 .pg-contact #contact { padding-top: var(--s12); }
 .pg-contact .site-foot { min-height: 30svh; display: flex; flex-direction: column; justify-content: flex-end; }
 .pg-contact .site-foot .in { width: 100%; }
+/* Opening text (21 Dec): when the clock shows, the text stops at the clock's right edge.
+   The clock starts at column 5 and is 108px wide (14px Inter, tabular figures), so the text width is
+   four columns, four gaps and the clock's width. Below 601px, where the clock is hidden, nothing changes. */
+@media (min-width: 601px) {
+  .statement:first-child .s1, .statement:first-child .s2 { grid-column: 1 / -1; max-width: calc(4 * ((100% - 11 * var(--gap)) / 12 + var(--gap)) + 108px); }
+  .statement:first-child .s2 { align-self: start; margin-top: var(--s3); }
+}
