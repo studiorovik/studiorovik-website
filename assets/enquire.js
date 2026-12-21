@@ -26,7 +26,7 @@
           '<p class="enq-kicker enq-logo"><span class="home" role="img" aria-label="STUDIO ROVIK"><span class="hzt" aria-hidden="true"><span class="hzw">STUDIO ROVIK</span><svg class="hzs" viewBox="0 0 39.4 100" focusable="false"><polygon points="0,100 9.4,100 39.4,0 30,0"/></svg></span></span></p>' +
           '<p class="enq-lead">Leave your email and tell us what brings you here. Every message is read by the studio personally.</p>' +
           '<fieldset class="enq-choices"><legend class="enq-sr">What brings you here?</legend>' +
-            '<label class="enq-choice"><input type="radio" name="reason" value="project" checked><span>I have a project to discuss</span></label>' +
+            '<label class="enq-choice"><input type="radio" name="reason" value="project" checked><span>I want to explore my options</span></label>' +
             '<label class="enq-choice"><input type="radio" name="reason" value="studio"><span>I’d like to know more about the studio</span></label>' +
           '</fieldset>' +
           '<div class="enq-row">' +
@@ -72,7 +72,7 @@
         headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
         body: JSON.stringify({
           email: email.value.trim(),
-          reason: reason && reason.value === 'studio' ? 'Would like to know more about the studio' : 'Has a project to discuss',
+          reason: reason && reason.value === 'studio' ? 'Would like to know more about the studio' : 'Wants to explore their options',
           page: location.pathname,
           _subject: 'Website enquiry'
         })
