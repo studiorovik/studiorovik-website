@@ -14,6 +14,12 @@ Standard (website):
               the subject itself is out of focus or blurred, whatever the resolution, so the
               photo FAILS.
 These are working thresholds set from the Northwood photos (Dec 2026), not an industry rule.
+
+LIMIT: the sharpness score finds the sharpest part of the photo, which may not be the subject.
+(The Northwood gate photo passed because the lorry was sharp while the two people in front were soft.)
+So a PASS here is not enough on its own. Before a photo goes live, also:
+  1. View the crop the website actually shows (each slot crops differently) at 100% size.
+  2. Check the subject itself, especially people and faces, is sharp. If not, the photo fails.
 """
 import sys, glob, os
 import cv2, numpy as np
