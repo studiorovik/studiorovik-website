@@ -528,3 +528,9 @@ html.enq-open { overflow: hidden; }
 .pg-contact #contact { padding-top: var(--s12); }
 .pg-contact .site-foot { min-height: 30svh; display: flex; flex-direction: column; justify-content: flex-end; }
 .pg-contact .site-foot .in { width: 100%; }
+/* Opening text size (21 Dec): keeps the ratio the founder liked on small screens, where the menu is 14px and the
+   opening text 16px (8:7). On screens where the menu is 16px (601px and wider) the opening text is 16 x 8/7, about 18.3px.
+   At 600px and below, where the header text shrinks, the opening text shrinks back to 16px. */
+@media (min-width: 601px) {
+  .statement:first-child .s1, .statement:first-child .s2 p { font-size: calc(var(--t-body) * 8 / 7); }
+}
