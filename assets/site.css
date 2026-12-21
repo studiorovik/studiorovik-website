@@ -311,6 +311,7 @@ body { timeline-scope: --about, --photo; }
 .fm { margin-top: -1.55em; }
 
 /* --- Opening sequence (intro.js adds html.intro; without JavaScript none of this applies) --- */
+html { scrollbar-gutter: stable; } /* keeps room for the scrollbar so nothing shifts sideways when it appears or hides (21 Dec) */
 html.intro { overflow: hidden; }
 html.intro main, html.intro #contact, html.intro .site-foot, html.intro .hdr .clock, html.intro .hdr nav, html.intro .fm a, html.intro .skip { opacity: 0; transform: translateY(14px); }
 html.intro .hdr .clock, html.intro .hdr nav { transform: none; }
