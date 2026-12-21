@@ -524,3 +524,7 @@ html.enq-open { overflow: hidden; }
   .enq { place-items: center; padding: var(--gutter); }
   .enq-panel { width: 100%; max-height: calc(100svh - 2 * var(--gutter)); padding: var(--s6) var(--s3) var(--s4); transform: translateY(18px); }
 }
+/* --- Contact as its own white page (21 Dec): contact details start near the top; footer sits at the bottom of the screen --- */
+.pg-contact #contact { padding-top: var(--s12); }
+.pg-contact .site-foot { min-height: 30svh; display: flex; flex-direction: column; justify-content: flex-end; }
+.pg-contact .site-foot .in { width: 100%; }
