@@ -602,3 +602,11 @@ html.enq-open { overflow: hidden; }
   .art-media { padding: var(--gutter) var(--gutter) var(--gutter) 0; }
   .art-fig img, .art-ph div { height: calc(100svh - var(--header) - 2 * var(--gutter)); }
 }
+
+/* Research images (22 Dec, later): first photo lines up with the top of the "Research" line, white space above;
+   captions sit under each photo in small grey text. */
+.art-fig figcaption { position: static !important; color: #8a8a8a !important; text-shadow: none !important; font-size: 12px; line-height: 1.4; padding: 6px 0 0 !important; }
+@media (min-width: 861px) {
+  .art-media { padding-top: calc(var(--s12) + 5px); }
+  .art-fig img, .art-ph div { height: calc(100svh - var(--header) - var(--s12) - 5px - var(--gutter) - 23px); }
+}
