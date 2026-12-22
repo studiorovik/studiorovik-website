@@ -542,11 +542,13 @@ html.enq-open { overflow: hidden; }
 .rlink:hover, .rlink:focus-visible { background-size: 100% 1px; }
 .studies h2.meta { margin: 0; font-weight: 400; }
 .art { padding-top: var(--s12); padding-bottom: var(--s8); }
-.art-kicker { margin: 0 0 var(--s3); }
+.art-top { max-width: calc(var(--t-body) * 40); display: flex; justify-content: space-between; align-items: baseline; gap: var(--s2); margin: 0 0 var(--s6); }
+.art-kicker, .art-cat { margin: 0; }
+.art-cat { text-align: right; color: #8a8a8a; }
 .art-kicker a { color: inherit; text-decoration: none; }
 .art h1 { font-size: calc(var(--t-body) * 8 / 7); font-weight: 400; line-height: 1.35; margin: 0; max-width: 34em; }
-.art-by { color: var(--grey, #BBBBBB); margin: var(--s2) 0 0; }
-.art-body { max-width: 40em; margin-top: var(--s8); }
+.art-by { color: #8a8a8a; margin-top: var(--s2) !important; }
+.art-body { max-width: 40em; margin-top: var(--s6); }
 .art-body p { margin: 0 0 var(--s2); line-height: 1.65; }
 .art-lead { font-size: calc(var(--t-body) * 8 / 7); line-height: 1.5 !important; margin-bottom: var(--s6) !important; }
 .art-note { border-top: 1px solid currentColor; padding-top: var(--s2); margin: 0 0 var(--s8); }
@@ -563,3 +565,32 @@ html.enq-open { overflow: hidden; }
 .art-more ul { list-style: none; padding: 0; margin: var(--s2) 0 0; }
 .art-more li { margin: 0 0 var(--s1); }
 .art-more a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* --- Research pages, two columns (22 Dec): article left, full-bleed reference images right.
+   On desktop each side scrolls on its own; on phones it is one column with the images after the article. --- */
+.art-split { display: flex; flex-direction: column; }
+.art-col { display: contents; }
+.art-col > * { order: 3; }
+.art-split main { order: 1; }
+.art-media { order: 2; }
+.art-split .site-foot { order: 4; }
+.art-fig { margin: 0; }
+.art-fig img, .art-ph div { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: #ececec; }
+.art-fig figcaption { color: #8a8a8a; font-size: 12px; line-height: 1.4; padding: 6px var(--gutter) var(--s2); }
+@media (min-width: 861px) {
+  html:has(body.pg-article) { scrollbar-gutter: auto; }
+  body.pg-article { height: 100svh; overflow: hidden; display: flex; flex-direction: column; }
+  .pg-article .hdr { flex: none; }
+  .art-split { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .art-col { display: block; overflow-y: auto; overscroll-behavior: contain; scroll-padding-top: 8px; scrollbar-width: none; }
+  .art-col::-webkit-scrollbar { display: none; }
+  .art-split .art-top, .art-split .art h1, .art-split .art-body, .art-split .art-more { max-width: none; }
+  .art-media { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+  .art-media::-webkit-scrollbar { display: none; }
+  .art-fig img, .art-ph div { aspect-ratio: auto; height: calc(100svh - var(--header)); }
+  .art-fig { position: relative; }
+  .art-fig figcaption { position: absolute; left: 0; bottom: 0; padding: var(--s1) var(--s2); color: #fff; text-shadow: 0 0 6px rgba(0,0,0,.45); }
+  .art-ph figcaption { color: #8a8a8a; text-shadow: none; }
+  .art-split .fm { position: static; }
+  .art-split .contact .g, .art-split .site-foot .g { grid-template-columns: repeat(6, minmax(0,1fr)); }
+}
