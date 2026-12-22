@@ -610,3 +610,8 @@ html.enq-open { overflow: hidden; }
   .art-media { padding-top: calc(var(--s12) + 5px); }
   .art-fig img, .art-ph div { height: calc(100svh - var(--header) - 2 * var(--gutter)); }
 }
+
+/* Research footnote and byline (22 Dec): one step more space above, same black Inter as the title, smaller size */
+.art-body .art-small, .art-body .art-by { color: var(--black, #000); font-weight: 400; font-size: 13px; line-height: 1.5; }
+.art-body .art-small { margin-top: var(--s6) !important; }
+.art-body .art-by { margin-top: var(--s1) !important; }
