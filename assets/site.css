@@ -615,3 +615,10 @@ html.enq-open { overflow: hidden; }
 .art-body .art-small, .art-body .art-by { color: var(--black, #000); font-weight: 400; font-size: 13px; line-height: 1.5; }
 .art-body .art-small { margin-top: var(--s6) !important; }
 .art-body .art-by { margin-top: var(--s1) !important; }
+
+/* Research headings (22 Dec): equal visible space between the Research line, the title, the summary and the rule (about 56px of white space each) */
+.art .art-top { margin-bottom: calc(var(--s6) - 2px); }
+.art .art-lead { margin-bottom: calc(var(--s6) + 3px) !important; }
+.art-body .art-by, .art-body .art-small { color: #8a8a8a; }
+.art-body .art-by { margin-top: var(--s6) !important; }
+.art-body .art-small { margin-top: var(--s2) !important; }
