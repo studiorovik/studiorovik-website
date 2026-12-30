@@ -622,3 +622,7 @@ html.enq-open { overflow: hidden; }
 .art-body .art-by, .art-body .art-small { color: #8a8a8a; }
 .art-body .art-by { margin-top: var(--s6) !important; }
 .art-body .art-small { margin-top: var(--s2) !important; }
+
+/* Header menu and clock in Tinos, the font of the section titles (30 Dec). Sized like the titles (x1.15) so they read the same size as before. Logo unchanged. */
+.hdr nav, .hdr .clock { font-family: "Tinos", "Times New Roman", Times, serif; font-size: calc(var(--t-body) * 1.15); letter-spacing: 0; }
+@media (max-width: 600px) { .hdr nav { font-size: calc(14px * 1.15); } }
