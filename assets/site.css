@@ -626,3 +626,40 @@ html.enq-open { overflow: hidden; }
 /* Header menu and clock in Tinos, the font of the section titles (30 Dec). Sized like the titles (x1.15) so they read the same size as before. Logo unchanged. */
 .hdr nav, .hdr .clock { font-family: "Tinos", "Times New Roman", Times, serif; font-size: calc(var(--t-body) * 1.15); letter-spacing: 0; }
 @media (max-width: 600px) { .hdr nav { font-size: calc(14px * 1.15); } }
+
+/* Header links go italic on hover, focus, press and for the current page; no underline (30 Dec). */
+@font-face { font-family: "Tinos"; font-weight: 400; font-style: italic; font-display: swap; src: url("fonts/tinos-latin-400-italic.woff2") format("woff2"); }
+.hdr nav a, .hdr nav a:hover { border-bottom: 0; }
+.hdr nav a:hover, .hdr nav a:focus-visible, .hdr nav a:active, .hdr nav a[aria-current] { font-style: italic; }
+.hdr nav a:focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+
+/* Language switch EN / IT / FR, top right, inside the menu (30 Dec). */
+.hdr nav { grid-column: 8 / -1; }
+.hdr .lang { display: inline-flex; gap: 0.55em; }
+.hdr .lang a { padding: 12px 0; }
+@media (max-width: 600px) {
+  .hdr nav { grid-column: 3 / -1; gap: 14px; }
+  .hdr .lang { gap: 0.45em; }
+}
+/* Phones: the switch folds into the current language code; tap it to pick another (no JavaScript). */
+.hdr .lang-m { display: none; position: relative; }
+.hdr .lang-m summary { list-style: none; cursor: pointer; padding: 12px 0; }
+.hdr .lang-m summary::-webkit-details-marker { display: none; }
+.hdr .lang-m[open] summary { font-style: italic; }
+.hdr .lang-pop { position: absolute; right: 0; top: 100%; display: flex; flex-direction: column; align-items: flex-end; background: inherit; padding: 0 0 8px; }
+.hdr .lang-pop a { padding: 6px 0; }
+@media (max-width: 600px) {
+  .hdr .lang { display: none; }
+  .hdr .lang-m { display: block; background: var(--white); }
+  .pg-about .hdr .lang-m { background: #000; }
+  .hdr nav { grid-column: 5 / -1; gap: 14px; justify-content: flex-end; }
+}
+@media (max-width: 370px) { .hdr nav { gap: 10px; } }
+@media (max-width: 600px) {
+  .hdr { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .hdr .home { flex: none; }
+  .hdr nav { flex: none; }
+}
+
+/* Header clock back in Inter at body size (2 Jan); menu links stay in Tinos. */
+.hdr .clock { font-family: var(--sans); font-size: var(--t-body); letter-spacing: normal; }

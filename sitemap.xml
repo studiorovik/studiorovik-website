@@ -1,16 +1,237 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://studiorovik.com/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/about</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/gallery</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/contact</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/privacy</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/first-flagship-store-london</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/neighbourhood-cafe-design-london</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/rear-extension-london</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/department-store-concession-design</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/hotel-lobby-bar-design-london</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/creative-studio-office-design-london</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/mews-house-renovation-london</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://studiorovik.com/research/pop-up-shop-design-london</loc><lastmod>2026-12-22</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://studiorovik.com/</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/"/>
+</url>
+<url><loc>https://studiorovik.com/it/</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/"/>
+</url>
+<url><loc>https://studiorovik.com/fr/</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/"/>
+</url>
+<url><loc>https://studiorovik.com/about</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/about"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/about"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/about"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/about"/>
+</url>
+<url><loc>https://studiorovik.com/it/about</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/about"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/about"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/about"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/about"/>
+</url>
+<url><loc>https://studiorovik.com/fr/about</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/about"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/about"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/about"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/about"/>
+</url>
+<url><loc>https://studiorovik.com/contact</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/contact"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/contact"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/contact"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/contact"/>
+</url>
+<url><loc>https://studiorovik.com/it/contact</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/contact"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/contact"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/contact"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/contact"/>
+</url>
+<url><loc>https://studiorovik.com/fr/contact</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/contact"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/contact"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/contact"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/contact"/>
+</url>
+<url><loc>https://studiorovik.com/gallery</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/gallery"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/gallery"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/gallery"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/gallery"/>
+</url>
+<url><loc>https://studiorovik.com/it/gallery</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/gallery"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/gallery"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/gallery"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/gallery"/>
+</url>
+<url><loc>https://studiorovik.com/fr/gallery</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/gallery"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/gallery"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/gallery"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/gallery"/>
+</url>
+<url><loc>https://studiorovik.com/privacy</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/privacy"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/privacy"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/privacy"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/privacy"/>
+</url>
+<url><loc>https://studiorovik.com/it/privacy</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/privacy"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/privacy"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/privacy"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/privacy"/>
+</url>
+<url><loc>https://studiorovik.com/fr/privacy</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/privacy"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/privacy"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/privacy"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/privacy"/>
+</url>
+<url><loc>https://studiorovik.com/research/creative-studio-office-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/creative-studio-office-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/creative-studio-office-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/creative-studio-office-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/creative-studio-office-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/creative-studio-office-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/creative-studio-office-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/research/department-store-concession-design</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/department-store-concession-design"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/department-store-concession-design</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/department-store-concession-design"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/department-store-concession-design</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/department-store-concession-design"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/department-store-concession-design"/>
+</url>
+<url><loc>https://studiorovik.com/research/first-flagship-store-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/first-flagship-store-london"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/first-flagship-store-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/first-flagship-store-london"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/first-flagship-store-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/first-flagship-store-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/first-flagship-store-london"/>
+</url>
+<url><loc>https://studiorovik.com/research/hotel-lobby-bar-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/hotel-lobby-bar-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/hotel-lobby-bar-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/hotel-lobby-bar-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/hotel-lobby-bar-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/hotel-lobby-bar-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/hotel-lobby-bar-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/research/mews-house-renovation-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/mews-house-renovation-london"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/mews-house-renovation-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/mews-house-renovation-london"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/mews-house-renovation-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/mews-house-renovation-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/mews-house-renovation-london"/>
+</url>
+<url><loc>https://studiorovik.com/research/neighbourhood-cafe-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/neighbourhood-cafe-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/neighbourhood-cafe-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/neighbourhood-cafe-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/neighbourhood-cafe-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/neighbourhood-cafe-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/neighbourhood-cafe-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/research/pop-up-shop-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/pop-up-shop-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/pop-up-shop-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/pop-up-shop-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/pop-up-shop-design-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/pop-up-shop-design-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/pop-up-shop-design-london"/>
+</url>
+<url><loc>https://studiorovik.com/research/rear-extension-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/rear-extension-london"/>
+</url>
+<url><loc>https://studiorovik.com/it/research/rear-extension-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/rear-extension-london"/>
+</url>
+<url><loc>https://studiorovik.com/fr/research/rear-extension-london</loc><lastmod>2026-12-30</lastmod>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://studiorovik.com/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://studiorovik.com/it/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://studiorovik.com/fr/research/rear-extension-london"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://studiorovik.com/research/rear-extension-london"/>
+</url>
 </urlset>

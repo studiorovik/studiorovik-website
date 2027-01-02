@@ -35,3 +35,13 @@ Claude (or anyone) opens a pull request → a preview link appears in the Action
 Files in `assets/` are cached by browsers for 30 days. Every page links them with a version tag,
 for example `assets/site.css?v=20261214`. When `site.css` or any script changes, change that number
 in every `.html` file (use the release date), so returning visitors fetch the new files.
+
+## Languages (EN / IT / FR)
+English pages are the source. Italian and French pages in `it/` and `fr/` are generated, never edited by hand.
+After changing any English page (or rebuilding the research articles with build.py), run:
+
+    python3 tools/i18n/build_i18n.py
+
+It adds the EN / IT / FR switch and hreflang links to every page, writes `it/` and `fr/`, and rebuilds `sitemap.xml`.
+Translations are in `tools/i18n/tr_*.py`, keyed by the exact English text. If any English text has no
+translation the script stops and lists it, so add the Italian and French there and run it again.
