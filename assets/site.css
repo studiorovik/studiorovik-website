@@ -660,3 +660,6 @@ html.enq-open { overflow: hidden; }
   .hdr .home { flex: none; }
   .hdr nav { flex: none; }
 }
+
+/* Header clock back in Inter at body size (2 Jan); menu links stay in Tinos. */
+.hdr .clock { font-family: var(--sans); font-size: var(--t-body); letter-spacing: normal; }
